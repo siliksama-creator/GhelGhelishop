@@ -10,6 +10,10 @@
 
 [🌐 وب‌سایت](https://ghelghelishop.com) · [🛒 فروشگاه](https://ghelghelishop.com/shop) · [🎮 بازی‌های آنلاین](https://user.ghelghelishop.com) · [📷 اینستاگرام](https://www.instagram.com/ghelgheli.2025) · [🟣 روبیکا](https://rubika.ir/ghelgheli_club)
 
+[![Website](https://img.shields.io/badge/Website-ghelghelishop.com-00c853?style=for-the-badge)](https://ghelghelishop.com)
+[![Follow](https://img.shields.io/badge/Instagram-%40ghelgheli.2025-E1306C?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/ghelgheli.2025)
+[![Rubika](https://img.shields.io/badge/Rubika-ghelgheli__club-8e24aa?style=for-the-badge)](https://rubika.ir/ghelgheli_club)
+
 </div>
 
 <div dir="rtl">
@@ -44,6 +48,16 @@
 هر پک یک کدِ یکتا دارد؛ در پلتفرم ثبتش کن و کارت‌ها، سکه و چرخ‌گردانِ جوایز مالِ تو می‌شوند. کالکشنِ کامل‌تر = تیمِ قوی‌تر در بازی‌های آنلاین.
 
 <div align="center"><img src="assets/reward-chest.webp" alt="جعبهٔ جوایز قلقلی" width="300"></div>
+
+## ❓ پرسش‌های پرتکرار
+
+**ثبت کد کارت قلقلی چطور انجام می‌شود؟** روی پشتِ هر کارت یک کدِ یکتا چاپ شده؛ وارد [اپلیکیشنِ قلقلی](https://user.ghelghelishop.com) شو و در بخشِ «ثبت کد» واردش کن تا کارت برای همیشه به کالکشنِ دیجیتال‌ات اضافه شود.
+
+**کارت کلکسیونی فوتبال قلقلی را از کجا بخرم؟** پک‌های ۵، ۱۰، ۲۰ و ۵۰ عددی در [فروشگاهِ رسمی](https://ghelghelishop.com/shop) موجود است؛ محتوای هر بسته را قبل از خرید همان‌جا مقایسه کن.
+
+**بازی آنلاین کارتی فوتبالِ قلقلی روی چه پلتفرمی اجرا می‌شود؟** مستقیم در مرورگرِ موبایل و کامپیوتر، بدونِ نصب — کافی است با شماره‌ات وارد [user.ghelghelishop.com](https://user.ghelghelishop.com) شوی.
+
+**قلقلی چیست؟** یک بازیِ کارتِ کلکسیونیِ فوتبالیِ ایرانی: پکِ فیزیکی بخر، کدِ کارت‌ها را ثبت کن، کالکشن بساز و با همان کارت‌ها در بازی‌های آنلاین و لیگ رقابت کن.
 
 ## 🌐 English
 
